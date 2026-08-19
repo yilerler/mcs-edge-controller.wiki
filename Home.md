@@ -1,8 +1,8 @@
 # Welcome to MCS Edge Controller Wiki
 
-本 Wiki 是 MCS Edge Controller 工程系統的**「人類閱讀介面 (Human-facing Knowledge Interface)」**。
+本 Wiki 是 MCS Edge Controller 工程系統的 **「知識展示介面 (Knowledge Presentation Interface)」**。
 
-它的核心任務是幫助開發者理解、使用、除錯與維護這套系統。如果您需要查閱系統的「絕對邊界」或「歷史決策脈絡」，請直接前往主儲存庫的架構正典：
+核心任務是幫助開發者理解、使用、除錯與維護這套系統。如果您需要查閱系統的「絕對邊界」或「歷史決策脈絡」，請直接前往主儲存庫的架構正典：
 
 ### 🏛️ 架構正典 (Authoritative Sources)
 本 Wiki 不生產架構真理，所有規範性定義皆以下列主儲存庫工件（Artifacts）為準：
